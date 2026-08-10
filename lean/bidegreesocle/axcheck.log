@@ -1,0 +1,27 @@
+'BidegreeSocle.SPmap_eq' does not depend on any axioms
+'BidegreeSocle.Pmap_invol' does not depend on any axioms
+'BidegreeSocle.Smap_invol' does not depend on any axioms
+'BidegreeSocle.PS_comm' does not depend on any axioms
+'BidegreeSocle.u_sq' does not depend on any axioms
+'BidegreeSocle.v_sq' does not depend on any axioms
+'BidegreeSocle.uv_comm' does not depend on any axioms
+'BidegreeSocle.v_kills_W2' does not depend on any axioms
+'BidegreeSocle.u_on_W2' does not depend on any axioms
+'BidegreeSocle.u_kills_W1' does not depend on any axioms
+'BidegreeSocle.v_on_W1' does not depend on any axioms
+'BidegreeSocle.socle_killed' does not depend on any axioms
+'BidegreeSocle.delta_TRU_nonzero' does not depend on any axioms
+'BidegreeSocle.socle_char' does not depend on any axioms
+'BidegreeSocle.trivial_action_killed' does not depend on any axioms
+'BidegreeSocle.W2_not_trivial' does not depend on any axioms
+'BidegreeSocle.cocycle_P' does not depend on any axioms
+'BidegreeSocle.cocycle_S' does not depend on any axioms
+'BidegreeSocle.cocycle_SP' does not depend on any axioms
+'BidegreeSocle.no_incoming' depends on axioms: [propext, Quot.sound]
+'BidegreeSocle.no_outgoing' depends on axioms: [propext, Quot.sound]
+'BidegreeSocle.dr_total_degree' depends on axioms: [propext, Quot.sound]
+'BidegreeSocle.single_step_gap' depends on axioms: [propext, Quot.sound]
+'BidegreeSocle.row3_lands_high' depends on axioms: [propext, Quot.sound]
+'BidegreeSocle.row3_cannot_reach_10' depends on axioms: [propext, Quot.sound]
+'BidegreeSocle.linForm_isHom' does not depend on any axioms
+'BidegreeSocle.hom_classify' does not depend on any axioms

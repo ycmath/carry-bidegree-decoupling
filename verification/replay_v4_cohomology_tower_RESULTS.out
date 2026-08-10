@@ -1,0 +1,74 @@
+Replay: cohomology of the Klein four-group over F2 and
+first-quadrant spectral sequence index arithmetic.
+
+========================================================================
+Block A -- H^n(V4; F2) via the minimal free resolution over F2[V4]
+========================================================================
+Group algebra R = F2[u,v]/(u^2, v^2), basis {1, u, v, uv}.
+Resolving the trivial module k = F2; exact F2 linear algebra.
+
+  computed Betti numbers beta_0..beta_4 = [1, 2, 3, 4, 5]
+  expected                              = [1, 2, 3, 4, 5]
+
+[PASS] Betti numbers beta_0..beta_4 equal 1, 2, 3, 4, 5
+         computed [1, 2, 3, 4, 5]
+[PASS] dim H^n(V4; F2) = n + 1 for n = 0, 1, 2, 3, 4
+         dims H^0=1, H^1=2, H^2=3, H^3=4, H^4=5
+[PASS] dim H^1(V4; F2) = 2
+         H^1 is 2-dimensional: two degree-1 polynomial generators
+
+  Reading: H^*(V4; F2) is the polynomial ring on two generators of
+  degree 1, whose degree-n graded piece has dimension n + 1.
+
+========================================================================
+Block B -- first-quadrant spectral sequence index arithmetic
+========================================================================
+Convention: d_r : E_r^{p,q} -> E_r^{p+r, q-r+1} for r >= 2,
+with E_r^{p,q} = 0 whenever p < 0 or q < 0 (first quadrant).
+Classes considered: bidegree (1,0) of total degree 1,
+                    bidegree (0,3) of total degree 3.
+
+  Incoming: a differential d_r lands on (1,0) only from the source
+  (p, q) with p + r = 1 and q - r + 1 = 0, i.e. (p, q) = (1-r, r-1).
+  Its first index is p(r) = 1 - r, an affine function of r.
+  boundary case r = 2:  p(2) = -1
+  difference p(r+1) - p(r) = -1 for every r, so p is strictly
+  decreasing; with p(2) < 0 this gives p(r) < 0 for all r >= 2.
+[PASS] no incoming differential into (1,0) for any r >= 2 (p(r) = 1-r < 0, all r)
+         argument: p(2) = -1 < 0 and p strictly decreasing in r
+
+  Outgoing: d_r sends (1,0) to (1+r, 0-r+1) = (1+r, 1-r).
+  Its second index is q(r) = 1 - r, an affine function of r.
+  boundary case r = 2:  q(2) = -1
+  difference q(r+1) - q(r) = -1 for every r, so q is strictly
+  decreasing; with q(2) < 0 this gives q(r) < 0 for all r >= 2.
+[PASS] no outgoing differential out of (1,0) for any r >= 2 (q(r) = 1-r < 0, all r)
+         argument: q(2) = -1 < 0 and q strictly decreasing in r
+
+  The two statements above are proved for all r >= 2 by the
+  boundary case together with monotonicity of an affine function;
+  they are not the result of scanning a finite range of r.
+[PASS] class at (1,0) is a permanent cycle and not a boundary
+         no incoming and no outgoing differential at any page
+
+  Row q = 3: d_r sends (p, 3) to (p + r, 4 - r).  To land on (1,0)
+  one needs 4 - r = 0, hence r = 4, and then p + 4 = 1, i.e.
+  p = -3 < 0, which is outside the first quadrant.
+[PASS] no differential out of the row q = 3 reaches (1,0)
+         forced r = 4 then p = -3 < 0
+
+  Total degrees: (1,0) has total degree 1, (0,3) has total degree 3.
+  Every differential raises total degree by exactly 1.
+[PASS] total-degree gap between (1,0) and (0,3) is 2 > 1
+         gap = 2, so no single differential connects them
+  Moreover (1,0) supports no outgoing differential at any page, so
+  no chain of differentials can start there either.
+
+========================================================================
+SUMMARY
+========================================================================
+  checks run    : 8
+  checks passed : 8
+  checks failed : 0
+
+VERDICT: ALL PASS

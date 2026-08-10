@@ -1,0 +1,145 @@
+Replay: socle of the two-dimensional block, the connecting map of
+its socle short exact sequence, and the binary carry map.
+
+========================================================================
+Setup -- basis, involutions, and the nilpotents u = P + I, v = sigmaP + I
+========================================================================
+  basis order: 0=UNK, 1=TRU, 2=FAL, 3=CON
+
+  P   : fixes UNK, swaps TRU <-> FAL, fixes CON   (rail swap)
+  sigmaP : swaps UNK <-> CON, fixes TRU, fixes FAL
+
+  P =
+      [ 1  0  0  0 ]
+      [ 0  0  1  0 ]
+      [ 0  1  0  0 ]
+      [ 0  0  0  1 ]
+  sigmaP =
+      [ 0  0  0  1 ]
+      [ 0  1  0  0 ]
+      [ 0  0  1  0 ]
+      [ 1  0  0  0 ]
+  u = P + I =
+      [ 0  0  0  0 ]
+      [ 0  1  1  0 ]
+      [ 0  1  1  0 ]
+      [ 0  0  0  0 ]
+  v = sigmaP + I =
+      [ 1  0  0  1 ]
+      [ 0  0  0  0 ]
+      [ 0  0  0  0 ]
+      [ 1  0  0  1 ]
+
+    P . UNK = UNK
+    P . TRU = FAL
+    P . FAL = TRU
+    P . CON = CON
+
+    sigmaP . UNK = CON
+    sigmaP . TRU = TRU
+    sigmaP . FAL = FAL
+    sigmaP . CON = UNK
+
+[PASS] P is the rail swap: fixes UNK, swaps TRU <-> FAL, fixes CON
+[PASS] sigmaP swaps UNK <-> CON and fixes TRU, FAL
+[PASS] P^2 = I
+[PASS] sigmaP^2 = I
+[PASS] P and sigmaP commute (Klein four-group action)
+[PASS] u^2 = 0
+         u = P + I is nilpotent of square zero over F2
+[PASS] v^2 = 0
+         v = sigmaP + I is nilpotent of square zero over F2
+[PASS] u v = v u
+         so F2^4 is a module over F2[u,v]/(u^2, v^2)
+
+========================================================================
+Block 1 -- socle of W2 = span{TRU, FAL} and the connecting map delta
+========================================================================
+  u . TRU = TRU+FAL
+  u . FAL = TRU+FAL
+  v . TRU = 0
+  v . FAL = 0
+
+[PASS] W2 = span{TRU, FAL} is stable under u and v (a submodule)
+[PASS] u . TRU = TRU + FAL
+         computed u . TRU = TRU+FAL
+
+  im(u|W2) is spanned by : TRU+FAL
+  the annihilator of the radical m = (u, v) inside W2 consists of
+  the nonzero vectors : TRU+FAL
+
+[PASS] v acts as zero on W2, so the radical acts on W2 through u alone
+[PASS] soc(W2) = ann_m(W2) = span{TRU + FAL}, one-dimensional
+         socle basis: TRU+FAL
+[PASS] soc(W2) = im(u|W2) (the socle is exactly the image of u on W2)
+         im(u|W2) = span{TRU+FAL}
+
+  Short exact sequence of modules:
+      0 --> soc(W2) --> W2 --> head(W2) --> 0
+  with soc(W2) = span{TRU + FAL} and head(W2) = W2 / soc(W2),
+  both one-dimensional trivial modules.  The connecting map sends
+  the generator of the head, the class of TRU, to u . TRU:
+      delta(TRU) = u . TRU = TRU+FAL
+
+[PASS] delta(TRU) := u . TRU is nonzero
+         delta(TRU) = TRU+FAL
+[PASS] delta lands in soc(W2)
+
+  Non-splitness.  If W2 were isomorphic to soc(W2) + head(W2) as a
+  direct sum of two one-dimensional trivial modules, then u would
+  act as the zero map on it.  Compare the two actions:
+  u restricted to W2 (basis TRU, FAL) =
+      [ 1  1 ]
+      [ 1  1 ]
+  u on soc + head (two trivial 1-dim modules) =
+      [ 0  0 ]
+      [ 0  0 ]
+
+[PASS] u acts nonzero on W2 but zero on any direct sum of two trivial 1-dimensional modules
+[PASS] therefore W2 is NOT isomorphic to soc(W2) + head(W2): the extension is non-split
+         delta is a nonzero class, a generator of the corresponding Ext^1
+
+  Loewy grading: soc(W2) is layer 0, head(W2) is layer 1, and delta
+  drops the layer by one.  It is a unary F2-linear map internal to W2.
+
+========================================================================
+Block 2 -- the binary carry map, a different object
+========================================================================
+  Two-bit encoding of the basis:
+      UNK -> 00
+      TRU -> 01
+      FAL -> 10
+      CON -> 11
+
+  Meet is bitwise AND, join is bitwise OR:
+      meet(TRU, FAL) = 01 AND 10 = 00 -> UNK
+      join(TRU, FAL) = 01 OR  10 = 11 -> CON
+
+  So the carry map is
+      W2 x W2 --> W1,   (TRU, FAL) |-> (meet, join) = (UNK, CON)
+  where W1 = span{UNK, CON} is the other summand.
+
+[PASS] meet(TRU, FAL) = UNK
+         computed UNK
+[PASS] join(TRU, FAL) = CON
+         computed CON
+[PASS] both outputs lie in W1 = span{UNK, CON}, not in W2
+
+  Class versus map -- these are different objects:
+    delta (Block 1) : unary,  one input, internal to W2
+                      (head(W2) --> soc(W2), a cohomology class)
+    carry (Block 2) : binary, two inputs, crosses to the other
+                      summand W2 x W2 --> W1, and returns a pair
+                      (meet, join); it is an operation, not a class.
+
+[PASS] the class is unary and internal to W2, while the carry map is binary and cross-summand: they are different objects
+         arities 1 vs 2; targets W2 vs W1
+
+========================================================================
+SUMMARY
+========================================================================
+  checks run    : 21
+  checks passed : 21
+  checks failed : 0
+
+VERDICT: ALL PASS
