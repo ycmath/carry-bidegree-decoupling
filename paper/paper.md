@@ -238,9 +238,9 @@ The mathematics is the author's, developed inside the author's carrier programme
 
 [7] W. C. Yang, *The Price of NOT on D4*, 2026. GitHub: https://github.com/ycmath/price-of-not-on-d4, doi:10.5281/zenodo.21800033
 
-[8] W. C. Yang, *The Cohomological Price of NOT*, 2026. GitHub: https://github.com/ycmath/cohomological-price-of-not, doi:10.5281/zenodo.21775055
+[8] W. C. Yang, *The Cohomological Price of NOT*, 2026. GitHub: https://github.com/ycmath/cohomological-price-of-not, doi:10.5281/zenodo.21774597
 
-[9] W. C. Yang, *No Genuine Degree-Three De Morgan Cohomology of the Dual-Rail Carrier, in Either Characteristic*, 2026. GitHub: https://github.com/ycmath/demorgan-degree-three-no-go, doi:10.5281/zenodo.21868976
+[9] W. C. Yang, *No Genuine Degree-Three De Morgan Cohomology of the Dual-Rail Carrier, in Either Characteristic*, 2026. GitHub: https://github.com/ycmath/demorgan-degree-three-no-go, doi:10.5281/zenodo.21868927
 
 [10] W. C. Yang, *Exact Selector Counting on the Odd Flat Carrier*, 2026. GitHub: https://github.com/ycmath/odd-flat-selector-count, doi:10.5281/zenodo.21868044
 

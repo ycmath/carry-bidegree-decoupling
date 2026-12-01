@@ -2,7 +2,7 @@
 
 **Won Chul Yang** — public edition v1.0 (2026)
 
-DOI: [10.5281/zenodo.21869440](https://doi.org/10.5281/zenodo.21869440)
+DOI: [10.5281/zenodo.21869439](https://doi.org/10.5281/zenodo.21869439)
 
 Part of the [Dual-Rail Carrier Program](https://github.com/ycmath/dual-rail-carrier-program) — the series hub (map, citation DAG, DOIs, release standards).
 
@@ -94,10 +94,10 @@ negation-cost parameter of the companion releases is a complexity
   (DOI: 10.5281/zenodo.21800033) — ν = dec on the resolved face.
 - *The Cohomological Price of NOT*:
   https://github.com/ycmath/cohomological-price-of-not
-  (DOI: 10.5281/zenodo.21775055) — dec as χ_σ-tower length.
+  (DOI: 10.5281/zenodo.21774597) — dec as χ_σ-tower length.
 - *No Genuine Degree-Three De Morgan Cohomology of the Dual-Rail
   Carrier*: https://github.com/ycmath/demorgan-degree-three-no-go
-  (DOI: 10.5281/zenodo.21868976) — the degree-axis companion.
+  (DOI: 10.5281/zenodo.21868927) — the degree-axis companion.
 - *Exact Selector Counting on the Odd Flat Carrier*:
   https://github.com/ycmath/odd-flat-selector-count
   (DOI: 10.5281/zenodo.21868044).

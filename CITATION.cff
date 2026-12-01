@@ -6,6 +6,6 @@ authors:
 title: "Carry and Associator Decouple by Bidegree: the Socle Differential of the Dual-Rail Carrier"
 version: v1.0.1
 date-released: 2026-08-10
-doi: 10.5281/zenodo.21869440
+doi: 10.5281/zenodo.21869439
 license: Apache-2.0
 repository-code: "https://github.com/ycmath/carry-bidegree-decoupling"
